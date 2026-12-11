@@ -1,0 +1,6 @@
+Flask==3.1.0
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.35
+numpy==1.26.4; python_version < "3.13"
+numpy==2.2.6; python_version >= "3.13"
+PyAutoGUI==0.9.54
