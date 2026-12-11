@@ -2,6 +2,23 @@
 
 A local-first Flask dashboard that uses MediaPipe hand landmarks and rule-based gesture recognition. It does not train a custom model. Camera frames are processed locally; SQLite stores preferences and detected activity.
 
+## Features
+
+- Real-time webcam hand-landmark detection with MediaPipe
+- Rule-based recognition for common hand gestures
+- Optional mouse, scrolling, click, and fixed Windows volume controls
+- Live dashboard for camera and controller status
+- SQLite-backed gesture settings and activity history
+- Public dashboard mode with hardware and mutation endpoints disabled
+- Responsive Flask/Bootstrap web interface
+
+## Screenshots
+
+> Add screenshots here:
+>
+> - `![Dashboard](docs/screenshots/dashboard.png)`
+> - `![Live detection](docs/screenshots/live-detection.png)`
+
 ## Project structure
 
 ```text
@@ -70,6 +87,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 Open <http://127.0.0.1:5000> in your browser. Keep the terminal running while you use the app. Stop Flask with `Ctrl+C`.
 To open the browser from another VS Code terminal, run `Start-Process "http://127.0.0.1:5000"`.
+You can also start the application through the entry module with `python index.py`.
 Run the backend smoke tests with `python -m unittest discover -s tests -v`.
 
 ## Public dashboard deployment
@@ -101,3 +119,7 @@ The hand-landmarker task model is fetched from Google's official MediaPipe model
 - **Computer control disabled:** Explicitly enable it on the Live detection or Gesture controls page. The permission intentionally resets to off when Flask restarts.
 - **Volume controls unavailable:** Volume gestures use Windows media-key support and are intentionally unavailable on non-Windows systems.
 - **Dashboard libraries do not load:** The visual dashboard uses CDN-hosted Bootstrap, Chart.js, Bootstrap Icons, and fonts; the Python backend and local camera pipeline remain local.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).

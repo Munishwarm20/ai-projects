@@ -1,11 +1,6 @@
-__pycache__/
-*.py[cod]
 .venv/
-venv/
-.env
-*.log
-.pytest_cache/
-hand_gesture_controller/database/*.db
+__pycache__/
 database/*.db
 models/*.task
 *.download
+.env
